@@ -4,12 +4,16 @@
 // It is not intended for manual editing.
 
 #![cfg_attr(rustfmt, rustfmt::skip)]
-test_helper::assert_value!(
+#[allow(unused_imports)]
+use test_helper::{
+    assert_value, marker::{NotRefUnwindSafe, NotSend, NotSync, NotUnpin, NotUnwindSafe},
+};
+assert_value!(
     crate ::duration::Duration : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::error::TryFromTimeError : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );
-test_helper::assert_value!(
+assert_value!(
     crate ::instant::Instant : Send & Sync & Unpin & UnwindSafe & RefUnwindSafe
 );

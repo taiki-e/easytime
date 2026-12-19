@@ -5,7 +5,7 @@ edition = "2021"
 publish = false
 
 [dependencies]
-taiki-e-test-helper = { version = "0.1", features = ["codegen"] }
+taiki-e-test-helper = { version = "0.2", features = ["codegen"] }
 
 [lints]
 workspace = true
